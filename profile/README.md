@@ -16,7 +16,7 @@
 
 Blazium Games builds two products that work well together but don't depend on each other:
 
-- **[Blazium Engine](https://blazium.app)** is a free, open-source 2D and 3D game engine, forked from [Godot](https://godotengine.org). It's MIT licensed, with no royalty, no seat fee and no revenue threshold.
+- **[Blazium Engine](https://blazium.app)** is a free, open-source 2D and 3D game engine. It's MIT licensed, with no royalty, no seat fee and no revenue threshold.
 - **[Blazium Games](https://blazium.games)** is an indie game store and hosted backend, where people play and publish games, applications, mods and assets. A game there doesn't have to be made with the engine: it also works with Godot, Unity, Unreal, Phaser and others.
 
 ## Blazium Engine
@@ -28,7 +28,7 @@ Blazium Games builds two products that work well together but don't depend on ea
 | [`blazium_4.8`](https://github.com/blazium-games/blazium/tree/blazium_4.8) | Godot 4.8 | 0.9.x (newest: 0.9.83) | New projects. Hub, the CLI, the crash reporter and the agent skills track this line. |
 | [`blazium-dev`](https://github.com/blazium-games/blazium/tree/blazium-dev) | Godot 4.3 | 0.6.x | Projects that stay on the Godot 4.3 base. |
 
-Blazium adds **50+ first-party modules** on top of Godot, and each one has its own public test project that runs headless with the engine's Autowork framework:
+Blazium ships **50+ first-party modules**, and each one has its own public test project that runs headless with the engine's Autowork framework:
 
 | | Modules |
 |---|---|
