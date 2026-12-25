@@ -16,7 +16,7 @@
 
 Blazium Games builds two products that work well together but don't depend on each other:
 
-- **[Blazium Engine](https://blazium.app)** is a free, open-source 2D and 3D game engine, forked from [Godot](https://godotengine.org). It's MIT licensed, with no royalty, no seat fee and no revenue threshold.
+- **[Blazium Engine](https://blazium.app)** is a free, open-source 2D and 3D game engine, built on [Godot](https://godotengine.org). It's MIT licensed, with no royalty, no seat fee and no revenue threshold.
 - **[Blazium Games](https://blazium.games)** is an indie game store and hosted backend, where people play and publish games, applications, mods and assets. A game there doesn't have to be made with the engine: it also works with Godot, Unity, Unreal, Phaser and others.
 
 ## Blazium Engine
